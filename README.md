@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-SAMP050813MPLNRLA2
+SAMP050813MPLNRLA2
